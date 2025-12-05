@@ -2,6 +2,7 @@
   "expo": {
     "name": "HealthSlotUK",
     "slug": "HealthSlotUK",
+    "scheme": "healthslot",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -24,7 +25,20 @@
       "predictiveBackGestureEnabled": false
     },
     "web": {
-      "favicon": "./assets/favicon.png"
-    }
+      "favicon": "./assets/favicon.png",
+      "firebase": {
+        "config": {
+          "apiKey": "AIzaSyAJlodjoVDiUzo8f4FgzkoaK4bMaktpkag",
+          "authDomain": "healthslotuk.firebaseapp.com",
+          "projectId": "healthslotuk",
+          "storageBucket": "healthslotuk.firebasestorage.app",
+          "messagingSenderId": "290953274304",
+          "appId": "1:290953274304:web:cf08ba77cf10eedbf4de25",
+          "measurementId": "G-RGYRNQZ536"
+        }
+      }
+    },
+
+    "plugins": ["expo-web-browser"]
   }
 }
